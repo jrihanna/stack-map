@@ -1,0 +1,13 @@
+{
+  "name": "stack-map",
+  "owner": {
+    "name": "Rihanna Zekri"
+  },
+  "plugins": [
+    {
+      "name": "stack-map",
+      "source": "./",
+      "description": "Scans your project folders and draws a map of what each side project runs on: languages, services, likely plans and domain expiry dates. Also spots .env and key files tracked by Git. Needs an assistant that can run commands on your computer, such as Claude Code."
+    }
+  ]
+}
